@@ -39,7 +39,7 @@ Modeling and simulation work using MATLAB/Simulink.
 - **Hardware:** Arduino, ESP32, sensors, electronic components
 - **Engineering:** MATLAB, Simulink
 - **Version Control:** Git, GitHub
-- **Programming:** C/C++, Python — include only what you've used
+- **Programming:** C/C++, Python 
 
 ## Currently Learning
 
