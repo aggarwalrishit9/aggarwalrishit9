@@ -2,7 +2,7 @@
   <img src="assets/github-banner.png" alt="Rishit Aggarwal — Engineering Portfolio" width="100%">
 </p>
 
-# Hi, I'm Rishit 👋
+# Hi, I'm Rishit 
 
 **Electrical & Electronics Engineering Student · VIT Vellore**
 
