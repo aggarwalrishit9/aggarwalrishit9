@@ -51,7 +51,6 @@ An endless falling new year website, built with Claude. [Try it live](https://fa
 
 ## Connect
 
-- [GitHub](https://github.com/aggarwalrishit9)
 - [LinkedIn](https://www.linkedin.com/in/rishit-aggarwal-88504b419/)
 
 ---
