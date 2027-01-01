@@ -20,19 +20,20 @@ Interested in electronics, embedded systems, automation, and control engineering
 
 ## Selected Projects
 
-### Tilt-Based LED Waterflow System
-A tilt-controlled LED sequence using a 555 timer, CD4017, and tilt sensors.
+### [Obstacle-Avoiding Robot Car](https://github.com/aggarwalrishit9/Obstacle-avoiding-robot-car)
+A sensor-based robotic car that detects obstacles and navigates on its own. `C++`
 
-### Smart Dustbin
-An electronics project exploring sensor-based automation.
+### [Tilt-Based LED Waterflow](https://github.com/aggarwalrishit9/Tilt-based-led-waterflow)
+Tilt sensing with an MPU6050 and Arduino Uno, driving an LED sequence through 555 timer and CD4017 circuits. `C++`
 
-### ESP32-CAM Experiments
-Exploring embedded camera hardware and configuration.
+### [Multi-Pattern LED Generator](https://github.com/aggarwalrishit9/Multi-pattern-led-generator)
+LED sequencing with timer, counter and logic-gate circuits, plus a Python simulation. `Python`
 
-### Control Systems
-Modeling and simulation work using MATLAB/Simulink.
+### [Fall into 2027](https://github.com/aggarwalrishit9/fall-into-2027)
+An endless falling new year website, built with Claude. [Try it live](https://fall-into-2027.netlify.app) `JavaScript`
 
-*Project details, implementation status, and supporting files will be documented in their respective repositories.*
+**Also explored:** smart dustbin, ESP32-CAM, and control systems modelling in MATLAB/Simulink.
+
 
 ## Tools & Technologies
 
